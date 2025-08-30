@@ -1,0 +1,126 @@
+/* Background */
+.settings-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.settings-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+  padding: 36px 32px 28px 32px;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  animation: fadeInUp 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.settings-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #185a9d;
+  margin-bottom: 0.25em;
+  text-align: center;
+}
+
+.settings-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1.5em;
+  text-align: center;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 0.7em 1em;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fafbfc;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border-color: #43cea2;
+  outline: none;
+}
+
+.form-input-readonly {
+  background: #f3f3f3;
+  color: #888;
+  border-style: dashed;
+}
+
+.settings-actions {
+  display: flex;
+  gap: 1em;
+  justify-content: flex-end;
+  margin-top: 1em;
+}
+
+.btn {
+  padding: 0.7em 1.5em;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+  color: #fff;
+}
+.btn-outline {
+  background: #fff;
+  color: #185a9d;
+  border: 2px solid #185a9d;
+}
+.btn-outline:hover {
+  background: #f3f3f3;
+}
+
+@media (max-width: 600px) {
+  .settings-card {
+    padding: 20px 8px 16px 8px;
+  }
+  .settings-container {
+    max-width: 98vw;
+  }
+  .settings-actions {
+    flex-direction: column;
+    gap: 0.7em;
+  }
+}

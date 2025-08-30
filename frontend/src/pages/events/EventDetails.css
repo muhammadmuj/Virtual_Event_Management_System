@@ -1,0 +1,134 @@
+/* Background */
+.event-details-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fc5c7d 0%, #6a82fb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.event-details-container {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.event-details-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+  padding: 36px 32px 28px 32px;
+  width: 100%;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  animation: fadeInUp 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.event-details-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.5em;
+  text-align: center;
+}
+
+.event-details-meta {
+  display: flex;
+  gap: 1.2em;
+  justify-content: center;
+  color: #6a82fb;
+  font-size: 1.1em;
+  margin-bottom: 1.2em;
+}
+
+.event-details-description {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 1.5em;
+  text-align: center;
+}
+
+.event-details-extra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5em;
+  font-size: 1.05em;
+}
+
+.event-details-attendees {
+  color: #333;
+}
+
+.event-details-status {
+  padding: 0.3em 1em;
+  border-radius: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: #f3f3f3;
+  color: #6a82fb;
+}
+.status-upcoming {
+  background: #eaf6ff;
+  color: #0077ff;
+}
+.status-ongoing {
+  background: #fffbe6;
+  color: #ffb300;
+}
+.status-completed {
+  background: #e6ffe6;
+  color: #00b300;
+}
+
+.btn {
+  padding: 0.7em 1.5em;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin: 0.5em auto 0 auto;
+  display: block;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%);
+  color: #fff;
+}
+.btn-outline {
+  background: #fff;
+  color: #6a82fb;
+  border: 2px solid #6a82fb;
+}
+.btn-outline:hover {
+  background: #f3f3f3;
+}
+
+@media (max-width: 600px) {
+  .event-details-card {
+    padding: 20px 8px 16px 8px;
+  }
+  .event-details-container {
+    max-width: 98vw;
+  }
+  .event-details-meta {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+  .event-details-extra {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+}

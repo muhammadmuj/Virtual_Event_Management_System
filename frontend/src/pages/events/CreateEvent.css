@@ -1,0 +1,133 @@
+/* Background */
+.create-event-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a82fb 0%, #fc5c7d 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.create-event-container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-event-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+  padding: 36px 32px 28px 32px;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  animation: fadeInUp 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.create-event-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.25em;
+  text-align: center;
+}
+
+.create-event-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1.5em;
+  text-align: center;
+}
+
+.create-event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+.form-row {
+  display: flex;
+  gap: 1em;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+textarea {
+  padding: 0.7em 1em;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fafbfc;
+  transition: border 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6a82fb;
+  outline: none;
+}
+
+.form-input-error {
+  border-color: #fc5c7d !important;
+  background: #fff0f3;
+}
+
+.form-error {
+  color: #fc5c7d;
+  font-size: 0.95em;
+  margin-top: 0.1em;
+}
+
+.create-event-btn {
+  margin-top: 0.5em;
+  padding: 0.9em 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%);
+  color: #fff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.create-event-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .create-event-card {
+    padding: 20px 8px 16px 8px;
+  }
+  .create-event-container {
+    max-width: 98vw;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 0.7em;
+  }
+}
